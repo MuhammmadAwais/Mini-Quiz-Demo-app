@@ -1,0 +1,21 @@
+/* Custom styles */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f0f4f8; /* Light blue-gray background */
+}
+/* Style for selected correct answer */
+.correct {
+  background-color: #10b981 !important; /* Green-500 */
+  color: white !important;
+  border-color: #059669 !important;
+}
+/* Style for selected incorrect answer */
+.incorrect {
+  background-color: #ef4444 !important; /* Red-500 */
+  color: white !important;
+  border-color: #dc2626 !important;
+}
+/* Smooth transition for elements */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}
